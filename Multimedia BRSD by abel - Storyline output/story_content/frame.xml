@@ -1,0 +1,1383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="npnxnanbnsnfns00000000101" textdirection="ltr" device="false" fontscale="100" kbshortcuts="false" skip_nav_enabled="true" outputtype="undefined" theme="classic">
+  <layouts>
+    <layout name="npnxnanbsnfns00000000101" font="Open Sans" controllayout="npnxnanbsnfns00000000101" colorscheme="npnxnanbnsnfns00000000101" string_table="npnxnanbnsnfns00000000101" />
+    <layout name="pxabnsnfns00000000101" font="Open Sans" controllayout="pxabnsnfns00000000101" colorscheme="npnxnanbnsnfns00000000101" string_table="npnxnanbnsnfns00000000101" />
+    <layout name="npxnabnsnfns00000000101" font="Open Sans" controllayout="npxnabnsnfns00000000101" colorscheme="npnxnanbnsnfns00000000101" string_table="npnxnanbnsnfns00000000101" />
+    <layout name="npnxnanbnsnfns00000000101" font="Open Sans" controllayout="npnxnanbnsnfns00000000101" colorscheme="npnxnanbnsnfns00000000101" string_table="npnxnanbnsnfns00000000101" />
+    <layout name="pxabnsnfns00000000100" font="Open Sans" controllayout="pxabnsnfns00000000100" colorscheme="npnxnanbnsnfns00000000101" string_table="npnxnanbnsnfns00000000101" />
+  </layouts>
+  <control_options>
+    <optiongroups>
+      <optiongroup name="sidebaroptions">
+        <options>
+          <option name="title_enabled" value="false">
+            <options>
+              <option name="title_text" value="Multimedia BRSD by abel" />
+            </options>
+          </option>
+          <option name="logo_enabled" value="false">
+            <options />
+          </option>
+          <option name="sidebar_enabled" value="false">
+            <options>
+              <option name="sidebarpos" value="left" />
+              <option name="closed" value="false" />
+            </options>
+          </option>
+          <optionlist name="tabs">
+            <listitems>
+              <listitem name="resources" value="false" group="linkright" />
+              <listitem name="outline" value="false" group="sidebar" />
+              <listitem name="glossary" value="false" group="sidebar" />
+              <listitem name="transcript" value="false" group="sidebar" />
+            </listitems>
+          </optionlist>
+          <option name="time_enabled" value="false">
+            <options>
+              <option name="time_format" value="elapsed" />
+            </options>
+          </option>
+          <option name="video_enabled" value="false">
+            <options>
+              <option name="height" value="135" />
+            </options>
+          </option>
+        </options>
+      </optiongroup>
+      <optiongroup name="menuoptions">
+        <options>
+          <option name="flow" value="free" />
+          <option name="wraplistitems" value="false" />
+          <option name="tooltips" value="true" />
+          <option name="autocollapse" value="true" />
+          <option name="autonumber" value="false" />
+          <option name="enableresultsicons" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="controls">
+        <options>
+          <option name="volume" value="true" />
+          <option name="seekbar" value="false">
+            <options>
+              <option name="readonly" value="false" />
+            </options>
+          </option>
+          <option name="pauseplay" value="false" />
+          <option name="replay" value="false" />
+          <option name="search" value="false" />
+          <option name="closed_captions" value="false">
+            <options>
+              <option name="font" value="Open Sans" />
+            </options>
+          </option>
+        </options>
+      </optiongroup>
+      <optiongroup name="bottombaroptions">
+        <options>
+          <option name="bottombar_enabled" value="true" />
+        </options>
+      </optiongroup>
+    </optiongroups>
+  </control_options>
+  <control_layouts>
+    <control_layout name="npnxnanbsnfns00000000101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns00000000101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns00000000101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns00000000101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns00000000100">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="false">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+  </control_layouts>
+  <colorschemes>
+    <colorscheme name="npnxnanbnsnfns00000000101">
+      <color_group name="infopanel">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7C2280" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x0000EE" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="title_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanelpopup">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7C2280" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x0000EE" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bio_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="timer">
+        <group_colors>
+          <color name="duration">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x00D7FF" alpha="100" stop="0" />
+                <color rgb="0x00ABFF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="elapsed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFEE347" alpha="100" stop="0" />
+                <color rgb="0xFCCC2A" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="stroke">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="window">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xEAEAEA" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF3F3F3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF7F7F7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="editor">
+        <group_colors>
+          <color name="slide_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="html_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF2F2F2" alpha="100" stop="0" />
+                <color rgb="0xAFAFAF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+                <color rgb="0xF4F4F4" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB1B1B1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="listitem">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="lines">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDFDFDF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE6E6E6" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="viewed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x909090" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC0E2F1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="base">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF7F7F7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xF3F3F3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="menu_shade">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDBDBDB" alpha="100" stop="0" />
+                <color rgb="0xC3C3C3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slide_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xCFCFCF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="button">
+        <group_colors>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF2F2F2" alpha="100" stop="0" />
+                <color rgb="0xAFAFAF" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+                <color rgb="0xF4F4F4" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB1B1B1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xCFCFCF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="checkbox">
+        <group_colors>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="check">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x33CC00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6BF8FF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="logo">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="menu">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF3F3F3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="scrollarea">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0xDEDEDE" alpha="100" stop="0" />
+                <color rgb="0xE8E8E8" alpha="100" stop="128" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF6F6F6" alpha="100" stop="0" />
+                <color rgb="0xF3F3F3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC4C4C4" alpha="100" stop="0" />
+                <color rgb="0xB2B2B2" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xCBCBCB" alpha="100" stop="0" />
+                <color rgb="0xBABABA" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icons">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD9D9D9" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detaila">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xA7A7A7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detailb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xCFCFCF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="searchinput">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDFDFDF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xADADAD" alpha="100" stop="0" />
+                <color rgb="0xFAFAFA" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icon">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8A8A8A" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6BF8FF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8A8A8A" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x333333" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="seekcontrol">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF5F5F5" alpha="100" stop="0" />
+                <color rgb="0xC7C7C7" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB1B1B1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB8B8B8" alpha="100" stop="0" />
+                <color rgb="0xEEEEEE" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE7E7E7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_position">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2D2D2D" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="tabs">
+        <group_colors>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF3F3F3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x555555" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x333333" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x333333" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF0F0F0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="transcript">
+        <group_colors>
+          <color name="div">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE1E1E1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="outline">
+        <group_colors>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC6C6C6" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF9F9F9" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE1E1E1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x0000EE" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="resource">
+        <group_colors>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE0E0E0" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="glossary">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC0E2F1" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x353535" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE6E6E6" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE7E7E7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="volume">
+        <group_colors>
+          <color name="thumb_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xA5A5A5" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD4D4D4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC8C8C8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF2F2F2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBCBCBC" alpha="100" stop="0" />
+                <color rgb="0xBCBCBC" alpha="100" stop="128" />
+                <color rgb="0xC3C3C3" alpha="100" stop="255" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+    </colorscheme>
+  </colorschemes>
+  <string_tables>
+    <string_table name="npnxnanbnsnfns00000000101">
+      <string id="check_include">Check to include</string>
+      <string id="clear">Clear and return to menu</string>
+      <string id="close">Close</string>
+      <string id="acc_closed_captions">Closed captions. Press the spacebar to toggle captions on and off.</string>
+      <string id="continue">Continue</string>
+      <string id="continueresponsive">Continue</string>
+      <string id="exit">Exit</string>
+      <string id="filter">Filter</string>
+      <string id="finish">FINISH</string>
+      <string id="acc_finish">finish</string>
+      <string id="definition">Definition</string>
+      <string id="acc_definition">definition</string>
+      <string id="glossary">Glossary</string>
+      <string id="terms">Terms</string>
+      <string id="outline">Menu</string>
+      <string id="disabled_orientation">Please rotate your device</string>
+      <string id="next">NEXT</string>
+      <string id="acc_next">next</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="transcript">Notes</string>
+      <string id="bio">Bio</string>
+      <string id="more_info">More info</string>
+      <string id="closed_captions">Captions</string>
+      <string id="acc_pause">pause</string>
+      <string id="acc_play">play</string>
+      <string id="send_an_email">Send an email</string>
+      <string id="prev">PREV</string>
+      <string id="acc_previous">previous</string>
+      <string id="question_list">Question List</string>
+      <string id="acc_replay">replay</string>
+      <string id="resources">Resources</string>
+      <string id="acc_resources">resources</string>
+      <string id="restart">Restart</string>
+      <string id="search">Search...</string>
+      <string id="acc_search_input">search</string>
+      <string id="search_in">Search in:</string>
+      <string id="search_results">Search Results</string>
+      <string id="acc_skipnavigation">Skip navigation. Press enter to return to the slide.</string>
+      <string id="slide_text_chk">Slide Text</string>
+      <string id="submitall">SUBMIT ALL</string>
+      <string id="acc_submitall">submit all</string>
+      <string id="submit">SUBMIT</string>
+      <string id="acc_submit">submit</string>
+      <string id="acc_volume">volume</string>
+    </string_table>
+  </string_tables>
+  <fonts>
+    <font name="Open Sans">
+      <files>
+        <file bold="true" italic="false" />
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+  </fonts>
+  <sounds enabled="true" />
+  <nav_data>
+    <outline>
+      <links>
+        <slidelink slideid="_player.5ZRgSt5UNRu" displaytext="login" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5ZRgSt5UNRu.5wn0xS73B38" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5ZRgSt5UNRu.6jb6Lpblqbc" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5nKXYr6EhX0" displaytext="menu" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5nKXYr6EhX0.60qF8OdzjAY" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5lRUunBfB4Y" displaytext="pendahuluan" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5lRUunBfB4Y.6N96ImQK6ar" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5lRUunBfB4Y.5dRLEl9Mwn3" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5lRUunBfB4Y.6kqzMc4NEJ4" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6hb9m73DD7c" displaytext="inti" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6hb9m73DD7c.5x7zUzfbKlj" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5WkZG43iVRh" displaytext="eval" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5WkZG43iVRh.5tkKiTH1pvv" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.64U2SNrqEVs" displaytext="profil" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.64U2SNrqEVs.6Dh9LeKkgTR" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5wiijXAmYs7" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5wiijXAmYs7.5pw4IjBOBp2" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6O7IQXPUD2h" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.5lrPlFO5I4e" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6Hgg0ffUSf5" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6b2hSgubYvy" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.5nOHnppWpMQ" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.5aFRQLq6kaN" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6qaZI0AoRmj" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.66H6beMNLgr" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.5gOGBFYwyWy" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.5d87mhC8e5M" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.5WPodYIj5Dm" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6mBYaqG8VWo" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.5kKoXOlmh55" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6519P9n4nUv" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6h1z7GS53bv" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.67BSswgtett" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.66DcwESSqBT" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6NSLP7SRFCl" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6YDtOf2IFkf" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6W2xBDPXV1V" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6VfwSozSps5" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6gKXrK33aie" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wiijXAmYs7.6gGcSuPSezP" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6WUjNDjjvHa" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6WUjNDjjvHa.6pZzkgYQLBj" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6XhsYXguhTP" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6fuPCsYoRqF" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.67cbnHdvQXw" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6m6RlHzLHL8" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.5gSDSIR1HeR" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6dmOTHvJI7N" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6IUaHpXih8r" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.5pcXjnyUtCN" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.5cf7tbH4r5j" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.5efRygSre0B" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.5aSb87xwKUX" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.5oI6A72WEXk" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6nW1QZjCRkZ" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6ISRPDyw8VI" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6ffeSz5DJ06" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6JpDno9QfOE" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.5jN9IRU0DKV" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.5hzwvhqvETU" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6ZOodS8jMHI" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.5cRDq4m4hZd" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6rFsUSl4MHq" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.6pIc8FppomG" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6WUjNDjjvHa.60fCFpRrATu" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5wyWLbk01m7" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5wyWLbk01m7.5ljBrtHRxhE" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.6JEHwrKqS8k" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.5bKn9jKxyV9" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.6MVIDV2xuSf" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.61Q795Bpb5L" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.69w65azevLr" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.6ZK0UEJGBQK" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.5vslicqg61i" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.5qt4KpjtWKV" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.5kVXhWIzrHo" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.6UbVVPiE63M" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.6oVwzZhSpkY" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.664Bzwjhc5g" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.69BBVnX0ELo" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.5okDMwVVjLP" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.6ADcnIKjGRK" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.6mtADWgSG3S" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.5rOauezflse" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.67TPN2BUdgj" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5wyWLbk01m7.6J1CIlUifbN" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6J6kzyJTRUZ" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6J6kzyJTRUZ.6PGRSJrv8Zd" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.5mViqyuDVbP" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.68NCaeWFt3Q" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.6Qv7SunWAgK" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.6qjaQ4UKQJS" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.6fQYBl34QXy" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.6PQjWMHj81R" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.5wetiGeBQ7W" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.621ksKAbLYV" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.639NUSFDBXM" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.62o5MaA2hJB" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.5t1KaRlPyqa" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.6kGnhKzzDyn" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.5qYv7DFErvf" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.6PXEiErUKKI" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.6IxzH2EOoZ7" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.6H4ZCYlD7lu" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.6bm92bm8oGQ" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6J6kzyJTRUZ.5cIMcXEEeBo" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6OccgnADKik" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6OccgnADKik.6hu5lpXDbR8" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6KRQ80gkjiw" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.5hFoA2pF8dB" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6CmcM1FrkUR" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6H5YvcMan6U" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6ECvZuHwU9J" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6990LmtoKIp" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6CKpicsrtHh" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.60rzVghQXDd" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6J5uJCqE5iq" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6lG1ZlG8fS3" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6X9DsnV5vkZ" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.63z5P04Tm8U" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6dc0OgSIrvS" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6OL0WXJtNcH" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.5Wcs1x0VNlS" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.6OccgnADKik.6PH85pe5Phg" displaytext="Untitled Slide" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6jFknIz7xiS" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6jFknIz7xiS.5VcjSCa3Az2" displaytext="Sebuah UMKM makanan ringan ingin mengganti kemasan plastik dengan kemasan karton berbentuk kubus. Tujuannya adalah mengurangi penggunaan plastik sekali pakai dan menghasilkan kemasan yang mudah dirakit. Tim desain membuat rancangan kemasan dengan panjang rusuk 12 cm. Sebelum diproduksi, seorang siswa diminta memeriksa gambar jaring-jaring, mengidentifikasi unsur kubus, dan memberikan rekomendasi kepada tim desain agar kemasan dapat dirakit tanpa kesalahan. Berdasarkan permasalahan tersebut, laporan hasil analisis yang paling tepat adalah ...." expand="false" type="slide" />
+            <slidelink slideid="_player.6jFknIz7xiS.5UrVNGDzgXU" displaytext="Dalam kegiatan penyaluran bantuan bencana, relawan menggunakan kotak berbentuk balok untuk mengemas bahan makanan dan kebutuhan sehari-hari. Kotak harus dirancang agar mudah dirakit, dapat ditutup dengan baik, dan tidak mengalami kesalahan pemasangan bagian karton. Salah satu kotak memiliki ukuran panjang 40 cm, lebar 30 cm, dan tinggi 25 cm. Pada rancangan jaring-jaringnya terdapat tiga pasang bidang persegi panjang. Seorang siswa diminta menyampaikan hasil analisis mengenai karakteristik balok dan rancangan jaring-jaring kepada koordinator pengemasan. Pernyataan yang paling tepat adalah ...." expand="false" type="slide" />
+            <slidelink slideid="_player.6jFknIz7xiS.6PX6dEgIPLF" displaytext="Dalam pembangunan tempat penampungan sementara, tenda darurat dapat dirancang menggunakan bentuk prisma segitiga. Bentuk ini memiliki dua bidang ujung berbentuk segitiga dan tiga bidang penghubung berbentuk persegi panjang. Sebuah tim relawan membuat miniatur tenda dengan penampang segitiga siku-siku yang memiliki panjang sisi 6 cm, 8 cm, dan 10 cm. Panjang miniatur tenda adalah 12 cm. Seorang siswa diminta menggambar jaring-jaring miniatur, mengidentifikasi unsur-unsur prisma, dan menjelaskan proses perakitannya kepada tim relawan." expand="false" type="slide" />
+            <slidelink slideid="_player.6jFknIz7xiS.6fwbClbG1Lf" displaytext="Sebuah kelompok siswa diminta membuat miniatur atap gazebo berbentuk limas segiempat untuk kegiatan pembelajaran desain bangunan. Atap tersebut memiliki alas berbentuk persegi dengan panjang sisi 12 cm. Dalam proses perancangan, siswa membuat gambar jaring-jaring dan harus memastikan bahwa seluruh bidang dapat dilipat sehingga membentuk atap limas yang utuh. Berdasarkan permasalahan tersebut, pilihlah semua pernyataan yang benar!" expand="false" type="slide" />
+            <slidelink slideid="_player.6jFknIz7xiS.6qvTVck2yBE" displaytext="Sebuah kelompok siswa membantu pelaku UMKM merancang kemasan produk berbahan karton. Setiap produk membutuhkan bentuk kemasan berbeda sesuai karakteristik barang yang akan dikemas.&#xA;Sebelum kemasan diproduksi, kelompok tersebut harus memeriksa karakteristik bangun ruang, jumlah unsur bangun, dan kesesuaian jaring-jaringnya. Hasil pemeriksaan akan dipresentasikan kepada pelaku UMKM dalam bentuk tabel.&#xA;Petunjuk: Pasangkan setiap pernyataan pada Kolom A dengan karakteristik bangun ruang atau jaring-jaring yang tepat pada Kolom B. " expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6Tp3Og897qt" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6Tp3Og897qt.5kiglbmwlmA" displaytext="Sebuah sekolah memiliki bak penampungan air berbentuk balok yang bagian atasnya terbuka. Karena bagian dalam bak mulai rusak, sekolah akan memasang keramik pada lantai dan keempat dinding bagian dalam. Tukang bangunan meminta bantuan untuk menentukan rumus luas permukaan yang sesuai agar kebutuhan keramik dapat diperkirakan.Jika panjang bak adalah p, lebar l, dan tinggi t, rumus yang tepat adalah ...." expand="false" type="slide" />
+            <slidelink slideid="_player.6Tp3Og897qt.5aqRcDO0qvY" displaytext="Seorang petani memiliki peti penyimpanan berbentuk balok untuk melindungi peralatan pertanian dari debu dan hujan. Seluruh bagian luar peti, termasuk tutup dan alas, akan dilapisi bahan pelindung. Sebelum membeli bahan, petani meminta pekerja menentukan rumus luas permukaan yang harus digunakan. Jika panjang peti adalah p, lebar l, dan tinggi t, rumus yang tepat adalah ...." expand="false" type="slide" />
+            <slidelink slideid="_player.6Tp3Og897qt.5Wp2xHvnbXF" displaytext="Relawan akan membuat tenda darurat berbentuk prisma segitiga. Terpal dipasang pada dua sisi miring berbentuk persegi panjang dan kedua ujung berbentuk segitiga. Bagian bawah tenda tidak ditutup karena bersentuhan langsung dengan tanah. Jika luas penampang segitiga adalah La, panjang kedua sisi miringnya adalah a dan b, serta panjang tenda adalah t, rumus kebutuhan terpal yang tepat adalah ...." expand="false" type="slide" />
+            <slidelink slideid="_player.6Tp3Og897qt.6DPphnlxong" displaytext="Sebuah gazebo sekolah memiliki atap berbentuk limas segiempat beraturan. Pengelola akan mengganti bahan penutup atap yang rusak. Bahan hanya dipasang pada empat sisi miring berbentuk segitiga, sedangkan bagian alas tidak ditutup. Jika panjang sisi alas adalah s dan tinggi sisi miring segitiga adalah ℓ, pilihlah semua pernyataan yang benar! " expand="false" type="slide" />
+            <slidelink slideid="_player.6Tp3Og897qt.699zssSk4QT" displaytext="Seorang petugas bangunan dan pelaku UMKM sedang merencanakan kebutuhan bahan untuk beberapa keperluan. Ada bak air yang akan dipasangi keramik, peti yang seluruh permukaannya dilapisi, serta tenda dan atap gazebo yang hanya ditutup pada bagian tertentu. Pasangkan setiap permasalahan dengan rumus yang tepat!  " expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5j1kz4rO6EA" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5j1kz4rO6EA.6ngNOx8eFha" displaytext="Sebuah sekolah akan memperbaiki bak penampungan air berbentuk balok dengan panjang 3 m, lebar 2 m, dan tinggi 1,5 m. Bagian dalam bak akan dilapisi bahan kedap air pada lantai dan keempat dindingnya, sedangkan bagian atas dibiarkan terbuka. Bahan pelapis dijual dalam kemasan 4 liter dengan daya sebar 3,5 m² per liter untuk satu lapisan. Karena permukaan bak membutuhkan dua lapisan, tukang harus menentukan jumlah kemasan yang dibeli. Jika harga setiap kemasan Rp175.000 dan anggaran sekolah Rp500.000, kesimpulan yang tepat adalah ...." expand="false" type="slide" />
+            <slidelink slideid="_player.5j1kz4rO6EA.5kkrYwSTIt4" displaytext="Sebuah posko bantuan bencana akan menyiapkan lima peti berbentuk balok untuk mengemas perlengkapan kebutuhan masyarakat. Setiap peti memiliki panjang 60 cm, lebar 40 cm, dan tinggi 30 cm. Seluruh permukaan luar peti, termasuk bagian atas dan bawah, akan dilapisi plastik pelindung. Petugas hanya memiliki persediaan plastik seluas 5 m² dan ingin memastikan apakah bahan tersebut cukup untuk melapisi kelima peti. Jika sisa potongan dan bahan sambungan diabaikan, kesimpulan yang tepat adalah ...." expand="false" type="slide" />
+            <slidelink slideid="_player.5j1kz4rO6EA.68xRFl5bPwp" displaytext="Relawan bencana akan membuat tenda pengungsian berbentuk prisma segitiga dengan panjang 6 m. Penampang tenda berbentuk segitiga siku-siku dengan panjang sisi 3 m, 4 m, dan 5 m. Terpal dipasang pada kedua sisi miring dan kedua ujung segitiga, sedangkan bagian bawah tidak ditutup karena bersentuhan dengan tanah. Terpal dijual dalam bentuk gulungan dengan ukuran 2,5 m × 10 m seharga Rp350.000 per gulung. Untuk memperkirakan kebutuhan pengadaan, relawan harus menghitung luas bagian yang ditutup dan jumlah gulungan yang harus dibeli. Jika tidak memperhitungkan bahan terbuang saat pemotongan, keputusan yang tepat adalah ....&#xA;&#xA;" expand="false" type="slide" />
+            <slidelink slideid="_player.5j1kz4rO6EA.5ksOAVq6ZEb" displaytext="Sebuah gazebo sekolah memiliki atap berbentuk limas segiempat beraturan dengan panjang sisi alas 4 m dan tinggi sisi tegak segitiga 3 m. Karena bahan penutup atap sudah rusak, pengelola sekolah akan menggantinya dengan bahan baru. Bahan tersebut hanya dipasang pada empat sisi miring berbentuk segitiga, tanpa menutup bagian alas. Setiap lembar bahan dapat menutupi permukaan seluas 6 m² dengan harga Rp280.000. Sekolah masih memiliki persediaan tiga lembar bahan dan harus menentukan kebutuhan pembelian tambahan. Pilihlah semua pernyataan yang benar berdasarkan permasalahan tersebut!" expand="false" type="slide" />
+            <slidelink slideid="_player.5j1kz4rO6EA.6N3iYumINAW" displaytext="Dalam kegiatan penanganan bencana, relawan akan menambah tenda pengungsian berbentuk prisma segitiga untuk menampung warga terdampak. Tenda tersebut memiliki penampang segitiga dengan panjang alas 6 m, tinggi 4 m, dan kedua sisi miring masing-masing 5 m. Panjang tenda adalah 8 m. Terpal dipasang pada kedua sisi miring dan kedua ujung tenda, sedangkan bagian bawah tidak ditutup karena bersentuhan dengan tanah. Terpal dijual dalam gulungan dengan luas efektif 25 m² per gulung seharga Rp350.000. Relawan memiliki anggaran Rp1.500.000 dan harus menentukan apakah anggaran tersebut cukup untuk membeli terpal yang dibutuhkan.&#xA;Berdasarkan permasalahan tersebut, pilihlah semua pernyataan yang benar!" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6cjGUQM2W2r" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6cjGUQM2W2r.6hn8g4x53xT" displaytext="Sebuah sekolah memasang tangki penampungan air hujan berbentuk kubus untuk menyediakan cadangan air saat musim kemarau. Tangki tersebut tidak direncanakan terisi penuh, melainkan hanya sampai 80% dari tinggi bagian dalamnya. Ruang kosong di bagian atas sengaja disediakan agar air tidak meluap ketika hujan deras dan tangki menerima tambahan aliran air. Jika panjang rusuk bagian dalam tangki dinyatakan dengan s, petugas sekolah meminta siswa menentukan model matematika yang tepat untuk mengetahui volume air yang benar-benar tertampung.&#xA;Rumus yang tepat adalah ...." expand="false" type="slide" />
+            <slidelink slideid="_player.6cjGUQM2W2r.6hj2JlTqd27" displaytext="Seorang petani menggunakan tempat penyimpanan gabah berbentuk balok untuk menyimpan hasil panen sebelum dijual. Tempat tersebut memiliki ukuran bagian dalam berupa panjang p, lebar l, dan tinggi t. Gabah hanya diisi sampai 90% dari tinggi wadah karena bagian atas harus menyisakan ruang untuk sirkulasi udara dan mencegah gabah tumpah ketika proses pengisian berlangsung. Petani meminta bantuan siswa untuk menentukan strategi yang tepat dalam memperkirakan volume gabah yang tersimpan, bukan kapasitas maksimum wadah. Model matematika yang tepat adalah ...." expand="false" type="slide" />
+            <slidelink slideid="_player.6cjGUQM2W2r.6nO4Me97nW1" displaytext="Petugas kebersihan lingkungan memeriksa saluran drainase berbentuk prisma dengan penampang menyerupai segitiga karena bagian dasarnya berbentuk huruf V. Saat pemeriksaan, air hujan hanya mengisi bagian bawah saluran dan tidak sampai ke tepi atas. Ruang kosong tersebut diperlukan agar saluran masih mampu menampung tambahan air ketika hujan deras sehingga tidak terjadi luapan ke jalan. Untuk memperkirakan volume air yang sedang tertampung, petugas harus menggunakan ukuran penampang air yang sebenarnya, bukan seluruh ukuran saluran. Jika lebar permukaan air dinyatakan dengan b, kedalaman air dengan h, dan panjang saluran dengan p, strategi perhitungan yang tepat adalah ....&#xA;" expand="false" type="slide" />
+            <slidelink slideid="_player.6cjGUQM2W2r.6mBc6obiFh8" displaytext="Sebuah usaha penggilingan padi menggunakan wadah penampung sementara berbentuk limas segiempat terbalik untuk menampung gabah sebelum dialirkan ke mesin pengemasan. Wadah tersebut memiliki alas berbentuk persegi dan sisi-sisi yang mengerucut menuju saluran pengeluaran di bagian bawah. Operator menetapkan bahwa gabah hanya boleh mengisi 75% dari kapasitas maksimum wadah. Sebanyak 25% ruang sisanya sengaja dikosongkan agar gabah tidak meluap dan dapat bergerak menuju saluran pengeluaran dengan lancar. Jika luas alas dinyatakan dengan La dan tinggi tegak wadah dengan t, pilihlah semua pernyataan yang benar mengenai strategi dan rumus volume yang digunakan!" expand="false" type="slide" />
+            <slidelink slideid="_player.6cjGUQM2W2r.6Da9ZQR23cT" displaytext="Dalam kegiatan pertanian dan pengelolaan fasilitas umum, terdapat berbagai wadah untuk menampung air dan bahan hasil panen. Bentuk wadah tersebut dapat berupa kubus, balok, prisma, maupun limas. Seorang petugas meminta siswa membantu menyusun panduan rumus agar perhitungan kapasitas dan volume isi tidak keliru. Dalam penyusunannya, siswa juga harus memperhatikan kondisi wadah yang tidak selalu diisi penuh karena adanya kebutuhan ruang kosong untuk mencegah luapan dan memudahkan proses pengisian.&#xA;Pilihlah semua pernyataan yang benar!" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6o0Ny1YU4xG" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6o0Ny1YU4xG.6Q6hd5gX1Dv" displaytext="Sebuah sekolah memasang tangki penampungan air berbentuk kubus untuk menyediakan cadangan air ketika pasokan air terganggu. Tangki tersebut memiliki panjang rusuk bagian dalam 1,5 m, tetapi petugas hanya mengisinya sampai 80% dari kapasitas maksimum agar tersedia ruang kosong untuk mencegah air meluap. Jika kebutuhan air sekolah mencapai 900 liter setiap hari, berapa lama persediaan air dalam tangki dapat memenuhi kebutuhan tersebut?&#xA;" expand="false" type="slide" />
+            <slidelink slideid="_player.6o0Ny1YU4xG.67Fg7ZzqBk8" displaytext="Sebuah sekolah memiliki tangki air berbentuk balok dengan panjang 2,5 m, lebar 2 m, dan tinggi 1,5 m. Untuk mencegah air meluap ketika proses pengisian, petugas hanya mengisi tangki sampai 90% dari tinggi keseluruhannya. Sekolah memiliki 300 peserta didik dengan alokasi kebutuhan air 15 liter per peserta didik setiap hari. Setelah kebutuhan air satu hari digunakan, petugas ingin mengetahui berapa liter air yang masih tersedia untuk hari berikutnya.&#xA;Sisa air dalam tangki setelah digunakan selama satu hari adalah ....&#xA;" expand="false" type="slide" />
+            <slidelink slideid="_player.6o0Ny1YU4xG.5YIr0AuVmkr" displaytext="Seorang peternak menggunakan bak minum berbentuk prisma segitiga untuk menyediakan air bagi ternaknya. Bak tersebut memiliki penampang segitiga dengan alas 1,2 m, tinggi 0,6 m, dan panjang 3 m. Untuk menghindari air meluap ketika ternak minum, bak hanya diisi sampai 75% dari kapasitas maksimumnya. Berdasarkan catatan peternak, 18 ekor sapi masing-masing membutuhkan 40 liter air setiap hari. Peternak ingin memastikan apakah persediaan air dalam bak cukup untuk memenuhi kebutuhan ternak selama satu hari.&#xA;&#xA;Kesimpulan yang tepat adalah ....&#xA;&#xA;" expand="false" type="slide" />
+            <slidelink slideid="_player.6o0Ny1YU4xG.5vZspLaM4E9" displaytext="Sebuah usaha penggilingan padi menggunakan wadah penampung gabah berbentuk limas segiempat terbalik sebelum gabah dipindahkan ke mesin pengemasan. Wadah tersebut memiliki alas berbentuk persegi dengan panjang sisi 2 m dan tinggi tegak 1,5 m. Operator hanya mengisi wadah sampai 75% dari kapasitas maksimum agar gabah tidak meluap dan proses pemindahan ke mesin tetap berjalan lancar. Gabah yang telah ditampung selanjutnya dimasukkan ke dalam karung dengan kapasitas 0,05 m³ per karung.&#xA;&#xA;Pilihlah semua pernyataan yang benar berdasarkan permasalahan tersebut!" expand="false" type="slide" />
+            <slidelink slideid="_player.6o0Ny1YU4xG.6hzrYcchQej" displaytext="Sebuah fasilitas umum membutuhkan tangki air untuk menyediakan cadangan air ketika terjadi gangguan pasokan. Pengelola membandingkan dua pilihan tangki, yaitu tangki A berbentuk kubus dengan panjang rusuk 1,5 m dan tangki B berbentuk balok dengan panjang 2 m, lebar 1,5 m, serta tinggi 1,2 m. Kedua tangki hanya akan diisi sampai 80% dari kapasitas maksimumnya untuk menyediakan ruang kosong agar air tidak meluap. Kebutuhan air masyarakat yang dilayani diperkirakan mencapai 950 liter setiap hari. Pengelola ingin membandingkan jumlah persediaan air dan lama pemanfaatan kedua tangki sebelum menentukan pilihan. Pilihlah semua pernyataan yang benar berdasarkan permasalahan tersebut!" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6DPJs1JpAuS" displaytext="Untitled Scene" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6DPJs1JpAuS.6HDdVysnylv" displaytext="Dalam kegiatan penanggulangan bencana, relawan akan membuat gudang sementara untuk menyimpan bantuan berupa makanan dan perlengkapan masyarakat. Bangunan tersebut merupakan gabungan balok sebagai bagian dinding dan prisma segitiga sebagai bagian atap. Bagian dinding memiliki panjang 6 m, lebar 4 m, dan tinggi 3 m, sedangkan atap memiliki panjang 6 m, tinggi segitiga 1,5 m, dan sisi miring 2,5 m. Seluruh dinding luar dan atap akan ditutup terpal, tetapi bagian lantai yang bersentuhan dengan tanah tidak perlu ditutup. Untuk mengantisipasi sambungan dan pemotongan, relawan menyediakan tambahan bahan sebesar 10% dari kebutuhan luas sebenarnya. Jika satu gulung terpal dapat menutupi 12 m² dan harganya Rp220.000, berapakah jumlah gulungan dan biaya yang harus disiapkan?&#xA;&#xA;" expand="false" type="slide" />
+            <slidelink slideid="_player.6DPJs1JpAuS.6LQE24RVJGp" displaytext="Sebuah fasilitas umum memperluas bak penampungan air dengan menambahkan ruang penyimpanan di samping bak utama. Bak tersebut membentuk bangun gabungan dari dua balok yang saling terhubung, yaitu bak utama berukuran panjang 3 m, lebar 2 m, dan tinggi 1,5 m serta bak tambahan berukuran panjang 1 m, lebar 1 m, dan tinggi 1,5 m. Untuk mencegah air meluap, kedua bagian hanya diisi hingga 80% dari kapasitas maksimumnya. Jika kebutuhan air masyarakat yang dilayani mencapai 2.000 liter setiap hari, petugas ingin mengetahui berapa hari persediaan air dapat digunakan dan berapa sisa air setelah kebutuhan selama empat hari terpenuhi.&#xA;" expand="false" type="slide" />
+            <slidelink slideid="_player.6DPJs1JpAuS.6V8rO8C3CBs" displaytext="Sebuah sekolah memiliki ruang kelas dengan bentuk gabungan balok dan prisma segitiga karena bagian plafonnya terbuka hingga mengikuti bentuk atap. Bagian ruang kelas berbentuk balok berukuran panjang 8 m, lebar 6 m, dan tinggi 3 m, sedangkan ruang di bawah atap berbentuk prisma segitiga dengan alas segitiga 6 m, tinggi segitiga 1,5 m, dan panjang 8 m. Untuk menjaga kualitas udara, pihak sekolah menetapkan kebutuhan sirkulasi udara setara enam kali volume ruangan setiap jam. Jika satu kipas exhaust mampu mengalirkan 600 m³ udara per jam, berapa kipas minimal yang harus dipasang agar kebutuhan sirkulasi udara terpenuhi?&#xA;&#xA;" expand="false" type="slide" />
+            <slidelink slideid="_player.6DPJs1JpAuS.6eLWSlQ09Qk" displaytext="Sebuah sekolah akan mengecat monumen identitas yang terdiri atas dua bangun ruang, yaitu balok sebagai bagian dasar berukuran 2 m × 2 m × 1 m dan kubus dengan panjang rusuk 1 m yang diletakkan tepat di atasnya. Pengecatan dilakukan pada seluruh bagian luar yang terlihat, sedangkan bagian bawah balok yang menempel pada lantai dan bidang pertemuan kedua bangun tidak dicat. Pengecatan dilakukan sebanyak dua lapisan. Satu liter cat dapat menutupi 4 m² untuk satu lapisan, sedangkan cat dijual dalam kaleng berisi 5 liter dengan harga Rp275.000 per kaleng. Berdasarkan kondisi tersebut, pilihlah semua pernyataan yang benar!" expand="false" type="slide" />
+            <slidelink slideid="_player.6DPJs1JpAuS.5n5JvEJfgZ7" displaytext="Sebuah usaha penggilingan padi menggunakan wadah penampung gabah yang terdiri atas ruang utama berbentuk balok berukuran 2 m × 2 m × 1,5 m dan bagian bawah berbentuk limas segiempat terbalik dengan sisi alas 2 m dan tinggi 0,9 m. Untuk mencegah gabah meluap serta memudahkan proses pengeluaran melalui corong, wadah hanya diisi sampai 85% dari kapasitas maksimumnya. Gabah yang terkumpul akan dimasukkan ke dalam karung dengan kapasitas 0,06 m³ per karung. Pengelola saat ini hanya memiliki persediaan 100 karung sehingga perlu memeriksa apakah jumlah tersebut mencukupi. Pilihlah semua pernyataan yang benar!" expand="false" type="slide" />
+          </links>
+        </slidelink>
+      </links>
+    </outline>
+  </nav_data>
+  <resource_data description="" />
+  <transcript_data />
+  <glossary_data />
+</bwFrame>
